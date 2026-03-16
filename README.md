@@ -8,7 +8,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-Latest-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
 [![Pandas](https://img.shields.io/badge/Pandas-Latest-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
-[![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
+
 
 <br/>
 
@@ -135,7 +135,7 @@ Random Forest        ███████████████████�
 **Prerequisites:** Python 3.8+ and Jupyter Notebook
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/loan-approval-model.git
+git clone https://github.com/AnnayaSingh/loan-approval-model.git
 cd loan-approval-model
 
 # 2. Create a virtual environment (optional)
@@ -193,7 +193,7 @@ loan-approval-model/
 │
 ├── 📓 LOAN_APPROVAL_MODEL.ipynb   # Main notebook (EDA → Training → GUI)
 ├── 📄 README.md                   # Project documentation
-└── 📊 loan_data.csv               # Dataset (614 records)
+└── 📊 loan.csv                    # Dataset (614 records)
 ```
 
 ---
